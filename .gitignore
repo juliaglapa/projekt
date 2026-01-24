@@ -1,3 +1,13 @@
-.*log
+**/*.log
+**/*.pygtex
+**/test
+**/*.aux
+**/*.pyg
+**/*.toc
+**/*.out
+**/*.listing
+**/*.pygstyle
+/.idea
 .*aux
 .*out
+/latex/scripts/_minted-main/default.pygstyle
