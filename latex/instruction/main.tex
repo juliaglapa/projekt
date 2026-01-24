@@ -1,0 +1,87 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{hyperref}
+\usepackage[T1]{fontenc}
+
+\title{Instrukcja instalacji maszyny virtualnej}
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\section{Pobranie oprogramowania virtualbox}
+Należy wejść na stronę 
+\url{https://www.virtualbox.org/wiki/Downloads}
+oraz pobrać odpowiednią wersję oprogramowania
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=1\linewidth]{screenshots/download.png}
+    \label{fig:placeholder}
+\end{figure}
+
+Następnie należy uruchomić pobrany plik oraz zainstalować oprogramowanie, klikając "Next" oraz "Yes" w instalatorze, a także zgadzając się na warunki użytkowania oraz klikająć "install" i kończąc instalację przyciskiem "finish" 
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{screenshots/finish.png}
+    \label{fig:placeholder}
+\end{figure}
+
+
+\newpage
+
+\section{Pobranie obrazu ISO}
+Należy wejść na stronę \url{https://ubuntu.com/download/desktop}
+oraz wybrać opcję "Download"
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{screenshots/downloadubuntu.png}
+    \label{fig:placeholder}
+\end{figure}
+\newpage
+
+\section{Tworzenie maszyny}
+Należy otworzyć zainstalowane oprogramowanie virtualbox oraz wybrać opcję 
+"Create new virtual machine (VM)"
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{screenshots/createvm.png}
+    \label{fig:placeholder}
+\end{figure}
+
+Następnie należy wybrać pobrany obraz ISO, nazwę maszyny wirtualnej oraz folder jej instalacji, a następnie wybrać opcję "next"
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{screenshots/image.png}
+    \label{fig:placeholder}
+\end{figure}
+\newpage
+Następnie należy wybrać nazwę użytkownika oraz ustawić jego hasło 
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{screenshots/password.png}
+\end{figure}
+
+Kolejnym krokiem jest przydzielenie zasobów maszynie wirtualnej
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{screenshots/resources.png}
+\end{figure}
+\newpage
+Po wykonaniu powyższych kroków maszyna powinna zaczynać się uruchamiać 
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.5\linewidth]{screenshots/startup.png}
+    \label{fig:placeholder}
+\end{figure}
+\newpage
+
+Oraz powinna poprawnie się uruchomić
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.75\linewidth]{screenshots/running.png}
+\end{figure}
+
+\end{document}
